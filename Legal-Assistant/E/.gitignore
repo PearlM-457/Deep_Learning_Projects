@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# big / regenerable files
+data/raw/*.html
+models/
+results/errors_*.jsonl
+
+.env
+
+_to_delete/
+*.zip

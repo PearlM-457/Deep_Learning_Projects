@@ -1,0 +1,20 @@
+# data
+requests>=2.31
+beautifulsoup4>=4.12
+pyyaml>=6.0
+pandas>=2.0
+numpy>=1.24
+
+# retrieval, evaluation, fine-tuning (run on Colab; torch is preinstalled there)
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+datasets          # needed by model.fit (fine-tuning)
+accelerate
+
+# api + demo
+fastapi>=0.110
+uvicorn>=0.29
+gradio>=4.0
+
+# tests
+pytest>=8.0

@@ -1,0 +1,79 @@
+{
+ "model": "intfloat/multilingual-e5-small",
+ "web_model": "Xenova/multilingual-e5-small",
+ "query_prefix": "query: ",
+ "dim": 384,
+ "n_chunks": 805,
+ "n_articles": 677,
+ "n_questions": 52,
+ "as_of": "2026-12-07",
+ "laws": [
+  {
+   "slug": "mehnat_kodeksi",
+   "title": "O'zbekiston Respublikasining Mehnat kodeksi",
+   "audience": [
+    "xodim",
+    "tadbirkor"
+   ]
+  },
+  {
+   "slug": "tadbirkorlik_kafolatlari",
+   "title": "Tadbirkorlik faoliyati erkinligining kafolatlari to'g'risida",
+   "audience": [
+    "tadbirkor"
+   ]
+  },
+  {
+   "slug": "istemolchilar_huquqlari",
+   "title": "Iste'molchilarning huquqlarini himoya qilish to'g'risida",
+   "audience": [
+    "xodim",
+    "tadbirkor"
+   ]
+  }
+ ],
+ "results": [
+  {
+   "model": "intfloat/multilingual-e5-base",
+   "top1": 0.3269230769,
+   "top3": 0.5384615385,
+   "top5": 0.6346153846,
+   "mrr@10": 0.4586233211,
+   "n": 52
+  },
+  {
+   "model": "intfloat/multilingual-e5-small",
+   "top1": 0.3653846154,
+   "top3": 0.5,
+   "top5": 0.5192307692,
+   "mrr@10": 0.4499160562,
+   "n": 52
+  },
+  {
+   "model": "bm25",
+   "top1": 0.1923076923,
+   "top3": 0.4038461538,
+   "top5": 0.5192307692,
+   "mrr@10": 0.3214438339,
+   "n": 52
+  },
+  {
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "top1": 0.1153846154,
+   "top3": 0.1923076923,
+   "top5": 0.25,
+   "mrr@10": 0.1644230769,
+   "n": 52
+  },
+  {
+   "model": "alphaedge-ai/multilingual-e5-base-uzs-16384",
+   "top1": 0.0384615385,
+   "top3": 0.0961538462,
+   "top5": 0.0961538462,
+   "mrr@10": 0.0683150183,
+   "n": 52
+  }
+ ],
+ "github_url": "https://github.com/PearlM-457/Deep_Learning_Projects/tree/main/Legal-Assistant",
+ "author_url": "https://pearlm-457.github.io/"
+}

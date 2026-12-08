@@ -7,7 +7,8 @@ Built for two kinds of users:
 - **Xodim** (employee): salary, vacation, dismissal, consumer rights
 - **Tadbirkor** (small business owner): hiring, YaTT rules, inspections, seller duties
 
-> Capstone project, Module 6 (Transformers), Najot Ta'lim. Status: **in progress**.
+> Capstone project, Module 6 (Transformers), Najot Ta'lim.
+> **Try it:** https://pearlm-457.github.io/Deep_Learning_Projects/Legal-Assistant/docs/
 
 **Not legal advice.** The assistant shows which articles of the law look relevant.
 For your specific situation, consult a lawyer.
@@ -129,7 +130,7 @@ uvicorn app:app --port 8000
 
 ## Live demo (GitHub Pages, free)
 
-**Demo:** *link added after publishing*
+**Live demo:** https://pearlm-457.github.io/Deep_Learning_Projects/Legal-Assistant/docs/
 
 `docs/` is a static website: the article embeddings are precomputed, and the visitor's browser embeds the
 question with the ONNX version of the same model (Transformers.js). No server, no hosting cost.
@@ -137,7 +138,7 @@ question with the ONNX version of the same model (Transformers.js). No server, n
 python scripts/07_export_web.py --model intfloat/multilingual-e5-small   # writes docs/data/
 ```
 Then enable GitHub Pages: repository Settings → Pages → Deploy from a branch → `main` / `(root)`.
-The site is served from `<repo>/huquqiy-yordamchi/docs/` (all paths in the page are relative, so it works from any folder).
+The site is served from `<repo>/Legal-Assistant/docs/` (all paths in the page are relative, so it works from any folder).
 
 The FastAPI + Gradio version (`app.py`, `Dockerfile`, `scripts/06_deploy_space.py`) runs locally or on any
 Docker host. Hugging Face now requires PRO for Docker/Gradio Spaces on free CPU, so the public demo is the
@@ -153,4 +154,4 @@ static site.
 - [x] embedding model comparison (Colab T4); fine-tuning script ready, run not finished
 - [x] static web demo (docs/), keyword mode works without a model
 - [x] semantic web demo (multilingual-e5-small in the browser)
-- [ ] GitHub Pages link
+- [x] published on GitHub Pages

@@ -1,0 +1,53 @@
+qid,question,audience,gold_law,gold_articles,difficulty,notes
+q001,Ish beruvchi oylikni kechiktirsa nima qilishim kerak?,xodim,mehnat_kodeksi,253;333,easy,253 = to'lash muddatlari; 333 = kechiktirgani uchun javobgarlik
+q002,Meni ishdan bo'shatishsa necha kun oldin ogohlantirishlari shart?,xodim,mehnat_kodeksi,165,easy,
+q003,Yillik ta'til necha kun bo'ladi?,xodim,mehnat_kodeksi,217,easy,21 kalendar kun
+q004,Sinov muddati eng ko'pi bilan qancha bo'lishi mumkin?,xodim,mehnat_kodeksi,130,easy,3 oy / rahbarlar 6 oy
+q005,Homilador bo'lsam meni ishdan haydashlari mumkinmi?,xodim,mehnat_kodeksi,408,medium,
+q006,Ish vaqtidan tashqari ishlaganim uchun ko'proq pul to'lanadimi?,xodim,mehnat_kodeksi,262,medium,
+q007,O'z xohishim bilan ishdan ketsam necha kun oldin aytishim kerak?,xodim,mehnat_kodeksi,160,easy,14 kalendar kun
+q008,Mehnat shartnomasi qog'ozda yozilishi shartmi yoki og'zaki kelishsa bo'ladimi?,tadbirkor,mehnat_kodeksi,106,medium,
+q009,Xodimni masofadan ishlashga qanday rasmiylashtiraman?,tadbirkor,mehnat_kodeksi,457;456,medium,
+q010,15 yoshli bolani ishga olsam bo'ladimi?,tadbirkor,mehnat_kodeksi,118;31;411,medium,16 yoshdan; 15 yoshda ota-ona roziligi bilan
+q011,Tadbirkorlik faoliyati deganda nima tushuniladi?,tadbirkor,tadbirkorlik_kafolatlari,3,easy,
+q012,Yakka tartibdagi tadbirkor ishchi yollay oladimi?,tadbirkor,tadbirkorlik_kafolatlari,6;mehnat_kodeksi:508;mehnat_kodeksi:507,hard,qonunlar o'rtasida farq bor: 6-modda yollash huquqisiz deydi; Mehnat kodeksida YaTT va xodim o'rtasidagi shartnoma bor
+q013,Davlat idoralari mening biznesimga aralashishi mumkinmi?,tadbirkor,tadbirkorlik_kafolatlari,34,medium,
+q014,Soliq yoki boshqa organ meni yiliga necha marta tekshirishi mumkin?,tadbirkor,tadbirkorlik_kafolatlari,39;40,medium,
+q015,Sifatsiz telefon sotib oldim qaytarib bersam bo'ladimi?,xodim,istemolchilar_huquqlari,13;14;17,easy,
+q016,Kafolat muddati ichida buzilgan tovarni bepul tuzatib berishlari shartmi?,xodim,istemolchilar_huquqlari,15;11,medium,
+q017,Do'kondan olgan kiyimim yoqmadi uni almashtirsam bo'ladimi?,xodim,istemolchilar_huquqlari,18,medium,10 kun ichida
+q018,Sotuvchi tovar haqida to'liq ma'lumot berishga majburmi?,tadbirkor,istemolchilar_huquqlari,6,easy,
+q019,Bayram kuni ishlasam ikki baravar haq to'lanadimi?,xodim,mehnat_kodeksi,263,easy,
+q020,Kechasi ishlaganim uchun qo'shimcha haq bormi?,xodim,mehnat_kodeksi,264,medium,
+q021,Ishdan bo'shatilganda qanday hollarda nafaqa beriladi?,xodim,mehnat_kodeksi,173,easy,
+q022,Ishdan ketganimda oxirgi oylikni qachon berishlari kerak?,xodim,mehnat_kodeksi,254;172,medium,
+q023,Mehnat daftarchasi hali ham kerakmi?,xodim,mehnat_kodeksi,125,easy,
+q024,Ta'tilga chiqmasdan uning o'rniga pul olsam bo'ladimi?,xodim,mehnat_kodeksi,234,medium,
+q025,Ishdan bo'shaganimda foydalanmagan ta'tilim uchun pul beriladimi?,xodim,mehnat_kodeksi,235,medium,
+q026,Ish beruvchi oyligimdan jarima sifatida pul ushlab qolishi mumkinmi?,xodim,mehnat_kodeksi,269;270,medium,
+q027,Haftasiga necha soat ishlash normal hisoblanadi?,xodim,mehnat_kodeksi,182,easy,40 soat
+q028,Oylik saqlanmagan holda o'z hisobimdan ta'til olsam bo'ladimi?,xodim,mehnat_kodeksi,241;242,medium,
+q029,Bola tug'ilgandan keyin uyda necha yil o'tirishim mumkin?,xodim,mehnat_kodeksi,405,medium,2 va 3 yoshgacha
+q030,Dekret ta'tili necha kun beriladi?,xodim,mehnat_kodeksi,404,hard,"""dekret"" so'zi qonunda yo'q"
+q031,Ikki joyda rasmiy ishlasam bo'ladimi?,xodim,mehnat_kodeksi,432;433,hard,"""o'rindoshlik"" so'zi savolda yo'q"
+q032,Noqonuniy ishdan bo'shatildim sudga qancha vaqt ichida murojaat qilishim kerak?,xodim,mehnat_kodeksi,560,medium,3 oy
+q033,Boshliq meni hamma oldida haqorat qildi ma'naviy zarar undirsam bo'ladimi?,xodim,mehnat_kodeksi,335;565,hard,
+q034,Ishga kech qolganim uchun qanday jazo berishlari mumkin?,xodim,mehnat_kodeksi,312;301,medium,
+q035,Ishda kompyuterni sindirib qo'ysam pulini to'lashim kerakmi?,xodim,mehnat_kodeksi,337;340;341,hard,
+q036,Ish beruvchi bilan kelisha olmasam qayerga shikoyat qilaman?,xodim,mehnat_kodeksi,545;543;529,hard,
+q037,Chet ellik dasturchini ishga olish uchun nima kerak?,tadbirkor,mehnat_kodeksi,523;521;30,medium,
+q038,Xizmat safariga yuborilsam yo'l va yashash xarajatlarini kim to'laydi?,xodim,mehnat_kodeksi,287,medium,
+q039,Ishxonada menga nisbatan jinsiy shilqimlik qilinsa nima qilishim kerak?,xodim,mehnat_kodeksi,8^1,medium,
+q040,Ayol bo'lganim uchun ishga olishmadi bu qonuniymi?,xodim,mehnat_kodeksi,4;119;392,hard,
+q041,Yakka tartibdagi tadbirkor sifatida qanday ro'yxatdan o'taman?,tadbirkor,tadbirkorlik_kafolatlari,11,medium,
+q042,Qaysi faoliyat turlari uchun litsenziya olish kerak?,tadbirkor,tadbirkorlik_kafolatlari,13,easy,
+q043,Necha xodimi bor korxona kichik biznes hisoblanadi?,tadbirkor,tadbirkorlik_kafolatlari,5,medium,
+q044,Raqobatchi kompaniya bizning tijorat sirimizni o'g'irlasa nima bo'ladi?,tadbirkor,tadbirkorlik_kafolatlari,37,medium,
+q045,Biznesimni yopmoqchiman faoliyatni qanday to'xtataman?,tadbirkor,tadbirkorlik_kafolatlari,48,medium,
+q046,Davlat organining noto'g'ri qarori sabab zarar ko'rdim kim qoplaydi?,tadbirkor,tadbirkorlik_kafolatlari,38;49,hard,
+q047,Internet do'kondan buyurtma qildim boshqa narsa kelib qoldi nima qilay?,xodim,istemolchilar_huquqlari,28^1,hard,
+q048,Buyurtmamni va'da qilingan kunda yetkazib berishmadi,xodim,istemolchilar_huquqlari,12^1,medium,
+q049,Bank kartamdan noqonuniy pul yechib olishdi iste'molchi sifatida huquqlarim qanday?,xodim,istemolchilar_huquqlari,28,hard,
+q050,Do'kon bilan kelisha olmadim sudga murojaat qilsam bo'ladimi?,xodim,istemolchilar_huquqlari,29,medium,
+q051,Onlayn sotuvchi sifatida mijozga qanday ma'lumotlarni berishim shart?,tadbirkor,istemolchilar_huquqlari,28^1;6,hard,
+q052,Shartnomada xaridorning huquqini cheklaydigan band yozsam kuchga egami?,tadbirkor,istemolchilar_huquqlari,21,medium,

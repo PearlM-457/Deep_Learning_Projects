@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huquqiy Yordamchi: savolingizga mos qonun moddasi</title>
+<meta name="description" content="Mehnat, tadbirkorlik va iste'molchi huquqlari bo'yicha savolingizni oddiy tilda yozing va mos qonun moddasini lex.uz havolasi bilan oling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5F7F6;
+    --surface: #FFFFFF;
+    --ink: #17212E;
+    --muted: #5D6B7A;
+    --rule: #D5DDE3;
+    --accent: #0E6A86;
+    --accent-ink: #FFFFFF;
+    --mark: #FBF1C7;
+    --ui: "Onest", system-ui, sans-serif;
+    --text: "Literata", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.55 var(--ui); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+  header.site { padding: 56px 0 28px; }
+  .brand { font: 800 clamp(34px, 6vw, 52px)/1.02 var(--ui); letter-spacing: -0.02em; margin: 0; }
+  .lede { max-width: 60ch; color: var(--muted); margin: 14px 0 0; font-size: 18px; }
+
+  /* search */
+  form.ask { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; }
+  .roles { display: inline-flex; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: 3px; margin-bottom: 14px; }
+  .roles input { position: absolute; opacity: 0; pointer-events: none; }
+  .roles label { white-space: nowrap; padding: 7px 16px; border-radius: 999px; cursor: pointer; font-weight: 500; font-size: 15px; color: var(--muted); }
+  .roles input:checked + label { background: var(--ink); color: var(--paper); }
+  .roles input:focus-visible + label { outline: 3px solid var(--accent); outline-offset: 1px; }
+  textarea { width: 100%; min-height: 84px; resize: vertical; border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; font: 400 18px/1.45 var(--ui); color: var(--ink); background: var(--surface); }
+  textarea::placeholder { color: #8C98A4; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+  button.go { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px; padding: 12px 22px; font: 700 16px var(--ui); cursor: pointer; }
+  button.go:hover { filter: brightness(1.08); }
+  button.go:disabled { opacity: .55; cursor: wait; }
+  .status { font-size: 14px; color: var(--muted); }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .examples button { border: 1px solid var(--rule); background: var(--paper); border-radius: 999px; padding: 6px 12px; font: 400 14px var(--ui); color: var(--ink); cursor: pointer; text-align: left; }
+  .examples button:hover { border-color: var(--accent); }
+
+  /* results: the article number is the hero of each result */
+  #results { margin: 28px 0 8px; }
+  .hit { display: grid; grid-template-columns: 132px 1fr; gap: 22px; padding: 26px 0; border-top: 1px solid var(--rule); }
+  .hit:first-child { border-top: 0; }
+  .num { font: 800 54px/0.95 var(--ui); letter-spacing: -0.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .num sup { font-size: 0.45em; vertical-align: top; }
+  .num small { display: block; font: 500 16px/1.2 var(--ui); letter-spacing: 0; color: var(--muted); margin-top: 6px; }
+  .hit .law { margin: 0; font-size: 14px; color: var(--muted); }
+  .hit h3 { margin: 2px 0 10px; font: 700 21px/1.3 var(--ui); }
+  .excerpt { margin: 0; font: 400 17px/1.7 var(--text); }
+  .excerpt mark { background: var(--mark); color: inherit; padding: 1px 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--accent); font-size: 15px; font-weight: 500; }
+  details .full p { font: 400 16px/1.7 var(--text); margin: 10px 0; }
+  .hit .links { margin-top: 10px; font-size: 15px; }
+  .empty { color: var(--muted); padding: 8px 0; }
+  .note { font-size: 14px; color: var(--muted); border-left: 3px solid var(--mark); padding: 2px 0 2px 12px; margin: 18px 0 0; }
+
+  /* about (English, for reviewers) */
+  section.about { margin: 64px 0 0; padding: 40px 0 0; border-top: 1px solid var(--rule); }
+  section.about h2 { font: 800 30px/1.15 var(--ui); letter-spacing: -0.01em; margin: 0 0 12px; }
+  section.about h3 { font: 700 19px/1.3 var(--ui); margin: 32px 0 8px; }
+  section.about p, section.about li { max-width: 68ch; }
+  ol.steps { padding-left: 22px; }
+  ol.steps li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 700; }
+  td.n, th.n { text-align: right; }
+  tr.web td { background: #EAF3F6; }
+  .tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; }
+  footer { margin: 56px 0 40px; font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 560px) {
+    header.site { padding-top: 36px; }
+    .hit { grid-template-columns: 1fr; gap: 6px; }
+    .num { font-size: 42px; }
+    .num small { display: inline; margin-left: 8px; }
+    .roles label { padding: 7px 12px; font-size: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <h1 class="brand">Huquqiy Yordamchi</h1>
+    <p class="lede">Ish, biznes yoki xarid bo'yicha savolingizni oddiy tilda yozing. Javob sifatida O'zbekiston qonunining aniq moddasini va uning lex.uz havolasini olasiz.</p>
+  </header>
+
+  <main>
+    <form class="ask" id="ask" autocomplete="off">
+      <div class="roles" role="radiogroup" aria-label="Kimsiz?">
+        <input type="radio" name="role" id="r-x" value="xodim" checked><label for="r-x">Men xodimman</label>
+        <input type="radio" name="role" id="r-t" value="tadbirkor"><label for="r-t">Men tadbirkorman</label>
+      </div>
+      <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Savol</label>
+      <textarea id="q" name="q" placeholder="Masalan: oyligimni ikki oydan beri kechiktirishyapti, nima qilay?" required minlength="3"></textarea>
+      <div class="row">
+        <button class="go" id="go" type="submit" disabled>Moddani topish</button>
+        <span class="status" id="status" aria-live="polite">Qonunlar yuklanmoqda…</span>
+      </div>
+      <div class="examples" id="examples" aria-label="Namuna savollar"></div>
+    </form>
+
+    <div id="results" aria-live="polite"></div>
+    <p class="note" id="disclaimer" hidden>Bu yuridik maslahat emas. Natijalar qonun moddalariga asoslangan; aniq vaziyatingiz uchun yurist bilan maslahatlashing.</p>
+  </main>
+
+  <section class="about" lang="en">
+    <h2>About this project</h2>
+    <p>A semantic search engine over Uzbek labor, consumer-protection and entrepreneurship law. People describe
+      their problem in everyday Uzbek; the system returns the articles (<i>moddalar</i>) that answer it, always with a
+      link to the official text on lex.uz. Built as the NLP capstone of a deep-learning course.</p>
+
+    <h3>How it works</h3>
+    <ol class="steps">
+      <li>The official texts are downloaded from lex.uz, split into articles, and cleaned of repealed articles and editor notes.</li>
+      <li>Every article is embedded once, offline, with a multilingual E5 model.</li>
+      <li>In your browser, the same model (ONNX, via Transformers.js) embeds your question; the closest articles are shown. No server is involved.</li>
+    </ol>
+
+    <h3>Evaluation</h3>
+    <p id="eval-intro">Accuracy on hand-written questions, each labeled with the correct article.</p>
+    <div class="tablewrap"><table id="eval"><thead><tr><th>Retriever</th><th class="n">Top-1</th><th class="n">Top-3</th><th class="n">MRR@10</th></tr></thead><tbody></tbody></table></div>
+    <p id="eval-note" style="font-size:15px;color:var(--muted)"></p>
+
+    <h3>Built with</h3>
+    <p>Python, BeautifulSoup, sentence-transformers, multilingual-E5, BM25, FastAPI and Gradio (API version), Transformers.js (this page), Google Colab T4.</p>
+    <p id="links"></p>
+  </section>
+
+  <footer id="footer">Bu yuridik maslahat emas. Qonunlar holati: <span id="asof">…</span></footer>
+</div>
+
+<script type="module">
+import { BM25, dotScores, rankArticles, bestParagraph, normalize } from "./search.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const EXAMPLES = {
+  xodim: ["Ish beruvchi oylikni kechiktirsa nima qilishim kerak?", "Yillik ta'til necha kun bo'ladi?", "Dekret ta'tili necha kun beriladi?", "Sifatsiz telefon sotib oldim, qaytarsam bo'ladimi?"],
+  tadbirkor: ["Mehnat shartnomasini yozma tuzmasdan ishga olish mumkinmi?", "Yakka tartibdagi tadbirkor ishchi yollay oladimi?", "Davlat idoralari biznesimga aralashishi mumkinmi?", "Onlayn sotuvchi mijozga qanday ma'lumot berishi shart?"],
+};
+
+let meta, chunks, emb = null, bm25, extractor = null, modelState = "loading";
+
+function setStatus(t) { $("status").textContent = t; }
+function role() { return document.querySelector('input[name="role"]:checked').value; }
+function shortLaw(t) { return t.replace(/^O'zbekiston Respublikasining\s+/i, ""); }
+
+function renderExamples() {
+  $("examples").innerHTML = EXAMPLES[role()].map((e) => `<button type="button">${esc(e)}</button>`).join("");
+  $("examples").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { $("q").value = b.textContent; search(); }));
+}
+
+function articleNumber(no) {
+  const [n, sup] = no.split("^");
+  return `${esc(n)}${sup ? `<sup>${esc(sup)}</sup>` : ""}<small>-modda</small>`;
+}
+
+function render(question, hits) {
+  if (!hits.length) {
+    $("results").innerHTML = `<p class="empty">Bu savolga mos modda topilmadi. Savolni boshqa so'zlar bilan yozib ko'ring.</p>`;
+    return;
+  }
+  $("results").innerHTML = hits.map((h) => {
+    const { index, paras } = bestParagraph(question, h.text);
+    const excerpt = index >= 0 ? paras[index] : h.title;
+    const full = paras.map((p, i) => `<p>${i === index ? `<mark>${esc(p)}</mark>` : esc(p)}</p>`).join("");
+    return `<article class="hit">
+      <div class="num" aria-label="${esc(h.no)}-modda">${articleNumber(h.no)}</div>
+      <div>
+        <p class="law">${esc(shortLaw(h.law_title))}</p>
+        <h3>${esc(h.title || "Nomsiz modda")}</h3>
+        <p class="excerpt"><mark>${esc(excerpt)}</mark></p>
+        ${paras.length > 1 ? `<details><summary>Moddaning to'liq matni</summary><div class="full">${full}</div></details>` : ""}
+        <div class="links"><a href="${esc(h.url)}" target="_blank" rel="noopener">lex.uz'da ochish</a></div>
+      </div></article>`;
+  }).join("");
+  $("disclaimer").hidden = false;
+}
+
+async function search(ev) {
+  ev?.preventDefault();
+  const q = $("q").value.trim();
+  if (q.length < 3 || !chunks) return;
+  const laws = new Set(meta.laws.filter((l) => l.audience.includes(role())).map((l) => l.slug));
+  let scores, mode;
+  if (extractor && emb) {
+    const out = await extractor(meta.query_prefix + normalize(q), { pooling: "mean", normalize: true });
+    scores = dotScores(emb, meta.dim, out.data);
+    mode = "Ma'no bo'yicha qidiruv";
+  } else {
+    scores = bm25.scores(q);
+    mode = modelState === "loading" && emb ? "Kalit so'z bo'yicha qidiruv (model hali yuklanmoqda)" : "Kalit so'z bo'yicha qidiruv";
+  }
+  render(q, rankArticles(chunks, Array.from(scores), 3, laws));
+  setStatus(mode);
+}
+
+function renderAbout() {
+  $("asof").textContent = meta.as_of;
+  const rows = (meta.results || []).map((r) => {
+    const web = r.model === meta.model;
+    const name = r.model.split("/").pop() + (web ? " (this page)" : "");
+    const f = (v) => (v == null ? "" : (100 * v).toFixed(0) + "%");
+    return `<tr class="${web ? "web" : ""}"><td>${esc(name)}</td><td class="n">${f(r.top1)}</td><td class="n">${f(r.top3)}</td><td class="n">${r["mrr@10"] == null ? "" : r["mrr@10"].toFixed(2)}</td></tr>`;
+  });
+  $("eval").querySelector("tbody").innerHTML = rows.join("") || `<tr><td colspan="4">Results will appear after the Colab run.</td></tr>`;
+  if (meta.n_questions) $("eval-intro").textContent =
+    `Accuracy on ${meta.n_questions} hand-written questions, each labeled with the correct article. Corpus: ${meta.n_articles} articles from ${meta.laws.length} laws.`;
+  $("eval-note").textContent = "Top-3 = the correct article is among the three shown. BM25 is a keyword baseline: it fails when people say \"oylik\" and the law says \"ish haqi\".";
+  const links = [];
+  if (meta.github_url) links.push(`<a href="${esc(meta.github_url)}">Source code on GitHub</a>`);
+  if (meta.author_url) links.push(`<a href="${esc(meta.author_url)}">Author</a>`);
+  $("links").innerHTML = links.join(" &nbsp;|&nbsp; ");
+}
+
+async function loadModel() {
+  const files = {};
+  try {
+    const { pipeline } = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1");
+    extractor = await pipeline("feature-extraction", meta.web_model, {
+      dtype: "q8",
+      progress_callback: (p) => {
+        if (p.status !== "progress" || !p.total) return;
+        files[p.file] = [p.loaded, p.total];
+        const [l, t] = Object.values(files).reduce((a, [x, y]) => [a[0] + x, a[1] + y], [0, 0]);
+        if (modelState === "loading") setStatus(`Model yuklanmoqda: ${Math.round((100 * l) / t)}% (faqat birinchi marta)`);
+      },
+    });
+    modelState = "ready";
+    setStatus("Tayyor: ma'no bo'yicha qidiruv");
+    if ($("q").value.trim().length >= 3 && $("results").innerHTML) search();
+  } catch (e) {
+    console.error(e);
+    modelState = "failed";
+    setStatus("Model yuklanmadi, kalit so'z qidiruvi ishlatilmoqda");
+  }
+}
+
+async function init() {
+  try {
+    [meta, chunks] = await Promise.all([fetch("data/meta.json").then((r) => r.json()), fetch("data/chunks.json").then((r) => r.json())]);
+    bm25 = new BM25(chunks.map((c) => c.text));
+    try { emb = new Float32Array(await fetch("data/embeddings.bin").then((r) => { if (!r.ok) throw 0; return r.arrayBuffer(); })); }
+    catch { emb = null; }
+  } catch (e) {
+    setStatus("Ma'lumotlar yuklanmadi. Sahifani yangilang.");
+    return;
+  }
+  renderAbout();
+  $("go").disabled = false;
+  setStatus(emb ? "Kalit so'z qidiruvi tayyor, model yuklanmoqda…" : "Kalit so'z qidiruvi tayyor");
+  if (emb && meta.web_model) loadModel();
+}
+
+document.querySelectorAll('input[name="role"]').forEach((r) => r.addEventListener("change", () => { renderExamples(); if ($("q").value.trim()) search(); }));
+$("ask").addEventListener("submit", search);
+$("q").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); search(); } });
+renderExamples();
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+# Laws included in the corpus.
+# doc_id = the number in the lex.uz URL, e.g. https://lex.uz/uz/docs/-6257288  ->  "-6257288"
+# Verified on lex.uz (Dec 2026). Before adding a new act, open it on lex.uz and make
+# sure it is NOT marked "Hujjat kuchini yo'qotgan" (no longer in force).
+#
+# audience: who usually asks about this law -> used for the "Men xodimman / Men tadbirkorman" toggle
+# article_ranges: optional, keep only these articles (e.g. ["1-30", "461-470"]). null = keep all.
+
+sources:
+  - slug: mehnat_kodeksi
+    title: "O'zbekiston Respublikasining Mehnat kodeksi"
+    doc_id: "-6257288"          # new Labor Code, approved by O'RQ-798 (28.10.2022), in force since 30.04.2023
+    audience: [xodim, tadbirkor]
+    enabled: true
+    article_ranges: null
+
+  - slug: tadbirkorlik_kafolatlari
+    title: "Tadbirkorlik faoliyati erkinligining kafolatlari to'g'risida"
+    doc_id: "-31846"            # law 69-II (25.05.2000): YaTT, rights of entrepreneurs, inspections
+    audience: [tadbirkor]
+    enabled: true
+    article_ranges: null
+
+  - slug: istemolchilar_huquqlari
+    title: "Iste'molchilarning huquqlarini himoya qilish to'g'risida"
+    doc_id: "-4704"             # law 221-I (26.04.1996): returns, warranty, seller duties
+    audience: [xodim, tadbirkor]
+    enabled: true
+    article_ranges: null
+
+  - slug: soliq_kodeksi
+    title: "O'zbekiston Respublikasining Soliq kodeksi"
+    doc_id: "-4674902"          # current Tax Code text (annex to O'RQ-599). VERY long.
+    audience: [tadbirkor]
+    enabled: false              # turn on after you pick the small-business chapters below
+    # TODO: open the code on lex.uz, find the articles on turnover tax (aylanmadan olinadigan soliq)
+    # and on self-employed persons, and put their ranges here, e.g. ["461-470"].
+    article_ranges: null
+
+  - slug: it_park
+    title: "IT Park rezidentlari to'g'risidagi hujjat"
+    doc_id: null                # TODO: find the current act on lex.uz (search "IT Park rezident")
+    audience: [tadbirkor]
+    enabled: false
+    article_ranges: null

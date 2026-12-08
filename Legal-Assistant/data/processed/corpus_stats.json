@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-07",
+  "laws": {
+    "mehnat_kodeksi": {
+      "title_on_page": "O'zbekiston Respublikasining Mehnat kodeksi",
+      "articles_found": 593,
+      "repealed_articles_skipped": 0,
+      "articles_kept": 593,
+      "chunks": 708
+    },
+    "tadbirkorlik_kafolatlari": {
+      "title_on_page": "TADBIRKORLIK FAOLIYATI ERKINLIGINING KAFOLATLARI TO'G'RISIDA",
+      "articles_found": 51,
+      "repealed_articles_skipped": 0,
+      "articles_kept": 51,
+      "chunks": 53
+    },
+    "istemolchilar_huquqlari": {
+      "title_on_page": "Iste'molchilarning huquqlarini himoya qilish to'g'risida",
+      "articles_found": 33,
+      "repealed_articles_skipped": 0,
+      "articles_kept": 33,
+      "chunks": 44
+    }
+  }
+}

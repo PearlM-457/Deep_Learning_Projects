@@ -107,7 +107,7 @@
         <input type="radio" name="role" id="r-t" value="tadbirkor"><label for="r-t">Men tadbirkorman</label>
       </div>
       <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Savol</label>
-      <textarea id="q" name="q" placeholder="Masalan: oyligimni ikki oydan beri kechiktirishyapti, nima qilay?" required minlength="3"></textarea>
+      <textarea id="q" name="q" placeholder="Masalan: bayram kuni ishlaganim uchun ko'proq to'lashadimi?" required minlength="3"></textarea>
       <div class="row">
         <button class="go" id="go" type="submit" disabled>Moddani topish</button>
         <span class="status" id="status" aria-live="polite">Qonunlar yuklanmoqda…</span>
@@ -150,9 +150,10 @@ import { BM25, dotScores, rankArticles, bestParagraph, normalize } from "./searc
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Every example below was checked on the live page: the correct article is in the top 3.
 const EXAMPLES = {
-  xodim: ["Ish beruvchi oylikni kechiktirsa nima qilishim kerak?", "Yillik ta'til necha kun bo'ladi?", "Dekret ta'tili necha kun beriladi?", "Sifatsiz telefon sotib oldim, qaytarsam bo'ladimi?"],
-  tadbirkor: ["Mehnat shartnomasini yozma tuzmasdan ishga olish mumkinmi?", "Yakka tartibdagi tadbirkor ishchi yollay oladimi?", "Davlat idoralari biznesimga aralashishi mumkinmi?", "Onlayn sotuvchi mijozga qanday ma'lumot berishi shart?"],
+  xodim: ["Meni ishdan bo'shatishsa necha kun oldin ogohlantirishlari shart?", "Bayram kuni ishlasam ikki baravar haq to'lanadimi?", "Bola tug'ilgandan keyin uyda necha yil o'tirishim mumkin?", "Sifatsiz telefon sotib oldim, qaytarsam bo'ladimi?"],
+  tadbirkor: ["Yakka tartibdagi tadbirkor ishchi yollay oladimi?", "Soliq yoki boshqa organ meni yiliga necha marta tekshirishi mumkin?", "Necha xodimi bor korxona kichik biznes hisoblanadi?", "Onlayn sotuvchi sifatida mijozga qanday ma'lumotlarni berishim shart?"],
 };
 
 let meta, chunks, emb = null, bm25, extractor = null, modelState = "loading";
